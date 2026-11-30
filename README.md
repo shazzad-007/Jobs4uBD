@@ -32,16 +32,6 @@
 
 🛠️ SMB AI প্লাগইন গাইড: ক্ষুদ্র ব্যবসার অপারেশন ও মার্কেটিং অটোমেশনের জন্য AI টুলের ব্যবহারিক নির্দেশিকা।
 
-🚀 গিটহাব পেজেসে (GitHub Pages) চালানোর নিয়ম
-
-এই রিপোজিটোরিটি ক্লোন (Clone) করুন অথবা সরাসরি HTML ফাইলটি ডাউনলোড করুন।
-
-রিপোজিটোরির Settings > Pages অপশনে যান।
-
-Source হিসেবে Deploy from a branch সিলেক্ট করুন এবং main ব্রাঞ্চের / (root) ফোল্ডার নির্বাচন করে Save করুন।
-
-কয়েক মুহূর্তের মধ্যেই আপনার লাইভ ওয়েবসাইট লিংক তৈরি হয়ে যাবে (যেমন: https://your-username.github.io/catalyst-bd/report.html)।
-
 🛠️ ব্যবহৃত প্রযুক্তি (Tech Stack)
 
 HTML5 & CSS3 (Custom Glassmorphism, CSS Grid/Flexbox, Keyframe Animations)
