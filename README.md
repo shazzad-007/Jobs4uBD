@@ -1,20 +1,61 @@
-# Jobs4uBD 🚀
+বাংলাদেশ এফ-কমার্স ও ক্ষুদ্র ব্যবসা মার্কেট রিসার্চ রিপোর্ট ২০২৬ (Catalyst.BD)
 
-**Jobs4uBD** is a modern, fast, and responsive career and job portal designed for job seekers in Bangladesh. It aggregates daily job circulars including government, private, bank, and local openings.
+বাংলাদেশের ই-কমার্স, ফেসবুক কমার্স (F-Commerce), শীর্ষ পণ্য বিভাগ, মূল প্রতিষ্ঠান, চ্যালেঞ্জ এবং ভবিষ্যৎ সুযোগের ওপর ভিত্তি করে তৈরি একটি ইন্টারঅ্যাক্টিভ 3D অ্যানিমেটেড ওয়েব রিপোর্ট।
 
-## ✨ Features
-* **Daily Updates:** Latest job listings updated regularly.
-* **Responsive Design:** Fully optimized for both desktop and mobile devices.
-* **Categories:** Easy filtering for Govt Jobs, Private Jobs, Bank Jobs, and more.
-* **Dark Theme:** Clean GitHub-inspired dark UI for a comfortable viewing experience.
+🌟 প্রজেক্টের মূল বৈশিষ্ট্যসমূহ (Key Features)
 
-## 🛠️ Built With
-* **HTML5** & **CSS3**
-* **FontAwesome** Icons
-* **JavaScript**
+রিয়েল-টাইম 3D WebGL ব্যাকগ্রাউন্ড (Three.js): ভাসমান জ্যামিতিক নেটওয়ার্ক এবং ডিজিটাল কমার্স পার্টিকেল, যা মাউস নাড়াচাড়ার সাথে প্যারালাক্স (Parallax) ইফেক্টে কাজ করে।
 
-## 🌐 Live Website
-Check out the live website here: [Jobs4uBD on GitHub Pages](https://shazzad-007.github.io/Jobs4uBD/)
+3D টিল্ট (Tilt) কার্ড ও গ্লাসমরফিজম UI: স্ট্যাটিসটিক্স এবং প্লাগইন কার্ডগুলোর ওপর মাউস নিলে ত্রিমাত্রিক (3D) অ্যাঙ্গেল ও গ্লো ইফেক্ট দেখা যায়।
 
----
-© 2026 Jobs4uBD. All rights reserved.
+ইন্টারেক্টিভ সেকশন নেভিগেশন: ৮টি আলাদা ক্যাটাগরিতে (সারসংক্ষেপ, বাজারের তথ্য, এফ-কমার্স, শীর্ষ পণ্য, মূল প্রতিষ্ঠান, চ্যালেঞ্জ, সুযোগ এবং SMB প্লাগইন গাইড) সহজে নেভিগেট করার সুবিধা।
+
+অ্যানিমেটেড ডেটা ভিজ্যুয়ালাইজেশন: ডায়নামিক প্রগ্রেস বার, টাইমলাইন এবং বিনিয়োগ বনাম আয়ের তুলনামূলক টেবিল।
+
+সিঙ্গেল-ফাইল আর্কিটেকচার: সম্পূর্ণ কোডটি একটি মাত্র HTML ফাইলে (index.html বা report.html) তৈরি, যা যেকোনো স্ট্যাটিক হোস্টিং বা GitHub Pages-এ সহজেই ডিপ্লয় করা যায়।
+
+📂 রিপোর্টে অন্তর্ভুক্ত বিষয়সমূহ
+
+📊 নির্বাহী সারসংক্ষেপ (Executive Summary): ২০২৫–২০২৯ সালের ই-কমার্স ও এফ-কমার্স প্রবৃদ্ধির মূল পরিসংখ্যান।
+
+📈 বাজারের আকার ও পূর্বাভাস: বিভাগ অনুযায়ী বাজারের হিস্যা, পেমেন্ট চিত্র (COD ও MFS) এবং লজিস্টিক্স ইকোসিস্টেম।
+
+📱 এফ-কমার্স বিশ্লেষণ: নারী উদ্যোক্তাদের অংশগ্রহণ, ভৌগোলিক বিস্তার এবং ৫টি কার্যকরী ব্যবসায়িক মডেল।
+
+🛍️ সর্বাধিক বিক্রিত পণ্য ও নিশ: ফ্যাশন, কসমেটিক্স, গ্যাজেট, খাদ্য ও ডিজিটাল পণ্যের বাজার বিশ্লেষণ ও ROI টেবিল।
+
+🏢 মূল প্রতিষ্ঠান ও প্ল্যাটফর্ম: দারাজ, চালডাল, প্রিয়শপ, বিকাশ, নগদ ও REDX-এর ভূমিকা।
+
+⚠️ চ্যালেঞ্জ ও ঝুঁকি: নকল পণ্য, ক্যাশ অন ডেলিভারি সমস্যা, অ্যালগরিদম নির্ভরতা ও আইনি কাঠামো।
+
+💡 ক্ষুদ্র ব্যবসার সুযোগ: নিশ এফ-কমার্স, লাইভ কমার্স, গ্রামীণ পণ্য সোর্সিং এবং ক্রস-বর্ডার রপ্তানি।
+
+🛠️ SMB AI প্লাগইন গাইড: ক্ষুদ্র ব্যবসার অপারেশন ও মার্কেটিং অটোমেশনের জন্য AI টুলের ব্যবহারিক নির্দেশিকা।
+
+🚀 গিটহাব পেজেসে (GitHub Pages) চালানোর নিয়ম
+
+এই রিপোজিটোরিটি ক্লোন (Clone) করুন অথবা সরাসরি HTML ফাইলটি ডাউনলোড করুন।
+
+রিপোজিটোরির Settings > Pages অপশনে যান।
+
+Source হিসেবে Deploy from a branch সিলেক্ট করুন এবং main ব্রাঞ্চের / (root) ফোল্ডার নির্বাচন করে Save করুন।
+
+কয়েক মুহূর্তের মধ্যেই আপনার লাইভ ওয়েবসাইট লিংক তৈরি হয়ে যাবে (যেমন: https://your-username.github.io/catalyst-bd/report.html)।
+
+🛠️ ব্যবহৃত প্রযুক্তি (Tech Stack)
+
+HTML5 & CSS3 (Custom Glassmorphism, CSS Grid/Flexbox, Keyframe Animations)
+
+Vanilla JavaScript (ES6+) (Interactive Tabs & 3D Card Tilt Physics)
+
+Three.js (r128) (3D WebGL Canvas & Particle System)
+
+Google Fonts (Noto Sans Bengali)
+
+👨‍💻 প্রস্তুতকারক ও তথ্যসূত্র
+
+প্রস্তুতকারক: মোহাম্মদ সাজ্জাদ হোসেন (Md. Shazzad Hossain) — Catalyst.BD
+
+প্রকাশকাল: ডিসেম্বর ২০২৬
+
+তথ্যসূত্র: ই-ক্যাব (e-CAB), দ্য ডেইলি স্টার, দ্য বিজনেস স্ট্যান্ডার্ড (TBS), SSRN, Trade.gov, DHL, Bangladesh Post।
